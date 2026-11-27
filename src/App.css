@@ -1,0 +1,7 @@
+.mainCountent{
+    background-image: url(/public/hero-banner.png);
+    width: 100%;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
